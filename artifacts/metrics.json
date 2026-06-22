@@ -1,0 +1,78 @@
+{
+  "leaderboard": [
+    {
+      "best_parameters": {
+        "model__max_depth": null,
+        "model__max_features": "sqrt",
+        "model__min_samples_leaf": 1,
+        "model__n_estimators": 171
+      },
+      "cv_average_precision": 0.8315701605921375,
+      "model": "random_forest",
+      "validation_average_precision": 0.8818273008497911
+    },
+    {
+      "best_parameters": {
+        "model__l2_regularization": 1.1236203565420875,
+        "model__learning_rate": 0.1785436060870726,
+        "model__max_iter": 206,
+        "model__max_leaf_nodes": 22
+      },
+      "cv_average_precision": 0.7360691316378981,
+      "model": "hist_gradient_boosting",
+      "validation_average_precision": 0.7932612757274871
+    },
+    {
+      "best_parameters": {
+        "model__C": 2.1368329072358767,
+        "model__solver": "lbfgs"
+      },
+      "cv_average_precision": 0.7290970812713994,
+      "model": "logistic_regression",
+      "validation_average_precision": 0.7887272282143681
+    }
+  ],
+  "run": {
+    "created_at_utc": "2026-06-22T06:52:05.727830+00:00",
+    "fraud_rate": 0.001667101358352777,
+    "pandas": "2.3.3",
+    "python": "3.11.9",
+    "random_state": 42,
+    "rows_after_deduplication": 283726,
+    "scikit_learn": "1.9.0",
+    "split_rows": {
+      "test": 56746,
+      "train": 170235,
+      "validation": 56745
+    }
+  },
+  "selected_model": "random_forest",
+  "test_metrics": {
+    "average_precision": 0.8117226898096723,
+    "confusion_matrix": [
+      [
+        56640,
+        11
+      ],
+      [
+        18,
+        77
+      ]
+    ],
+    "f2": 0.8226495726495726,
+    "false_negatives": 18,
+    "false_positives": 11,
+    "precision": 0.875,
+    "recall": 0.8105263157894737,
+    "roc_auc": 0.9291125069562576,
+    "threshold": 0.08187134502923976,
+    "true_negatives": 56640,
+    "true_positives": 77
+  },
+  "threshold_selection": {
+    "selection_precision": 0.803921568627451,
+    "selection_recall": 0.8723404255319149,
+    "selection_rule": "maximum_recall_at_precision_floor",
+    "threshold": 0.08187134502923976
+  }
+}

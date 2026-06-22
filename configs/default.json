@@ -1,0 +1,13 @@
+{
+  "random_state": 42,
+  "test_size": 0.20,
+  "validation_size": 0.20,
+  "cv_folds": 3,
+  "search_iterations": 12,
+  "threshold": {
+    "objective": "fbeta",
+    "beta": 2.0,
+    "minimum_precision": 0.80
+  }
+}
+
